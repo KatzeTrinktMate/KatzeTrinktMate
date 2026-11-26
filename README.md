@@ -23,10 +23,8 @@ Web administration app built for Microfix as my high school final project.
 - **Database:** MySQL
 
 ### [Librery-Manager](https://github.com/KatzeTrinktMate/Librery-Manager)
-(in process)
-Library inventory management system built in pure Vanilla Java (no frameworks), running as a CLI application.
-
-- **Architecure:** Maven
+(In progress) Library inventory management system built in pure Vanilla Java (no frameworks), running as a CLI application.
 - **Language:** Java
 - **Database:** PostgreSQL
+- **Build Tool:** Maven
 
