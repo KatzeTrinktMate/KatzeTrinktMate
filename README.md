@@ -26,7 +26,7 @@ Web administration app built for Microfix as my high school final project.
 (in process)
 Library inventory management system built in pure Vanilla Java (no frameworks), running as a CLI application.
 
--**Architecure:** Maven
--**Language:** Java
--**Database:** PostgreSQL
+- **Architecure:** Maven
+- **Language:** Java
+- **Database:** PostgreSQL
 
