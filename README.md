@@ -13,6 +13,13 @@ My goal is to build programs and tools that make everyday tasks quicker and easi
 
 ## Projects
 
+### [Librery-Manager](https://github.com/KatzeTrinktMate/Librery-Manager)
+(In progress) Library inventory management system built in pure Vanilla Java (no frameworks), running as a CLI application.
+- **Language:** Java
+- **Database:** PostgreSQL
+- **Build Tool:** Maven
+
+
 ### [NanoCatxz](https://github.com/Ttho0mas/Proyecto_NanoCatxz)
 
 Web administration app built for Microfix as my high school final project.
@@ -21,10 +28,3 @@ Web administration app built for Microfix as my high school final project.
 - **Backend:** PHP
 - **Frontend:** HTML, CSS, JavaScript
 - **Database:** MySQL
-
-### [Librery-Manager](https://github.com/KatzeTrinktMate/Librery-Manager)
-(In progress) Library inventory management system built in pure Vanilla Java (no frameworks), running as a CLI application.
-- **Language:** Java
-- **Database:** PostgreSQL
-- **Build Tool:** Maven
-
