@@ -1,6 +1,6 @@
 # Hi, welcome! ヾ(^v^)
 
-I'm Bruno, a backend developer student :rage3:.
+I'm a backend developer student :rage3:.
 My goal is to build programs and tools that make everyday tasks quicker and easier for anyone 🧉.
 
 ![Greeting](assets/welcome2.gif) 
